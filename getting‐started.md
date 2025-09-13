@@ -34,4 +34,4 @@
             <field name="email" type="String" unique="true"/>
         </entity>
     </entities>
-</model>```
+</model>
