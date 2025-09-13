@@ -21,3 +21,17 @@
         </plugin>
     </plugins>
 </build>
+
+## 2. Crear archivo modelo
+
+```xml
+<!-- src/main/resources/model.xml -->
+<model>
+    <entities>
+        <entity name="User">
+            <field name="id" type="Long" primaryKey="true"/>
+            <field name="name" type="String" length="100"/>
+            <field name="email" type="String" unique="true"/>
+        </entity>
+    </entities>
+</model>```
